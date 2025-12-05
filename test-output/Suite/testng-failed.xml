@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <parameter name="url" value="https://automationexercise.com/"/>
+    <classes>
+      <class name="testPackage.TestERPScenarios">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testingViewAndCartBrandProducts"/>
+          <include name="writeTestCases"/>
+          <include name="testingScrollUpAndScrollDownFunctionality"/>
+          <include name="setUp"/>
+          <include name="testingAddReviewOnProduct"/>
+          <include name="testingProductOrdered"/>
+        </methods>
+      </class> <!-- testPackage.TestERPScenarios -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
